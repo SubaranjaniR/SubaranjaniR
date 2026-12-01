@@ -1,6 +1,6 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=header&text=Subaranjani%20R&fontSize=42&fontColor=fff&animation=twinkling&fontAlignY=32&desc=AI%2FML%20Undergrad%20%7C%20Building%20intelligent%2C%20real-world%20applications&descAlignY=62&descSize=16" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=header&text=Subaranjani%20R&fontSize=42&fontColor=fff&animation=twinkling&fontAlignY=32&desc=AI%2FML%20Undergraduate%20%7C%20Building%20intelligent%2C%20real-world%20applications&descAlignY=62&descSize=16" />
 
 <a href="https://git.io/typing-svg">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&duration=3000&pause=1000&color=70A5FD&center=true&vCenter=true&width=750&lines=AI+%26+Data+Science+Undergraduate;Machine+Learning+%7C+Deep+Learning+%7C+GenAI;Building+ML-Powered+Web+Applications;Always+Learning%2C+Always+Building" alt="Typing SVG" />
